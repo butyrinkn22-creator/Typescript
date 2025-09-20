@@ -2,36 +2,39 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <title>TypeScript</title>
+  <title>Розширене привітання з кольором</title>
   <link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
-    <main class="container">
-        <h1>Привітання</h1>
-        <form id="greetForm">
-            <label for="colorSelect">Колір фону:</label>
-                <select id="colorSelect">
-                    <option value="white">white</option>
-                    <option value="blue">blue</option>
-                    <option value="green">green</option>
-                    <option value="yellow">yellow</option>
-                    <option value="black">black</option>
-                </select>
-            <label for="nameInput">Ім'я:</label>
-            <input type="text" id="nameInput" placeholder="Введіть ім'я">
+  <main class="container">
+    <h1>Розширене привітання</h1>
 
-            <label for="ageInput">Вік:</label>
-            <input type="number" id="ageInput" placeholder="Введіть вік" min="0" required>
+    <form id="greetForm">
+      <label for="colorSelect">Колір фону:</label>
+      <select id="colorSelect">
+        <option value="white">white</option>
+        <option value="blue">blue</option>
+        <option value="green">green</option>
+      </select>
 
-            <label for="hobbyInput">Хобі:</label>
-            <input type="text" id="hobbyInput" placeholder="Введіть хобі">
+      <label for="nameInput">Ім'я:</label>
+      <input type="text" id="nameInput" placeholder="Введіть ім'я" required>
 
-            <label for="expInput">Досвід (роки):</label>
-            <input type="number" id="expInput" placeholder="Кількість років" min="0" required>
-            <button type="button" id="greetBtn">Привітати!</button>
-        </form>
-            <output id="result"></output>
-    </main>
-    <script src="../script.js"></script>
+      <label for="ageInput">Вік:</label>
+      <input type="number" id="ageInput" placeholder="Введіть вік" min="0" required>
+
+      <label for="hobbyInput">Хобі:</label>
+      <input type="text" id="hobbyInput" placeholder="Введіть хобі" required>
+
+      <label for="expInput">Досвід (роки):</label>
+      <input type="number" id="expInput" placeholder="Кількість років" min="0" required>
+
+      <button type="button" id="greetBtn">Привітати!</button>
+    </form>
+
+    <output id="result"></output>
+  </main>
+
+  <script src="../script.js"></script>
 </body>
 </html>
